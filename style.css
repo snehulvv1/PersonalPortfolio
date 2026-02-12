@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: white;
+}
+.nav-link:hover{
+     font-weight: bold;
+     transition: 1s linear ;
+
+}
+
+.main{
+    max-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.img{
+     max-width: 100%;
+     max-height: 550px;
+     object-fit: contain;
+
+}
+.main h3{
+    font-size: 3.4rem;
+    font-weight: 700;
+}
+.main h6{
+    font-size: 1.4rem;
+    line-height: 1;
+}
+.btn1:hover{
+    background-color: white;
+    color: black;
+}
+
+.btn2:hover{
+    background-color: red;
+    color: white;
+}
+.about .img{
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.about h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+.skill-title{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+.skill{
+    background-color: rgb(245, 231, 231);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 50px;
+    position: relative;
+    height: 25px;
+    width: 100%;
+   
+    
+}
+.skilvalues{
+    animation: load 3s normal forwards;
+    background-color: black;
+    height: 25px;
+    width: 0;
+    border-radius: 50px;
+}
+.skilvalues1{
+    animation: load1 3s normal forwards;
+    background-color: black;
+    height: 25px;
+    width: 0;
+    border-radius: 50px;
+}
+.skilvalues2{
+    animation: load2 3s normal forwards;
+    background-color: black;
+    height: 25px;
+    width: 0;
+    border-radius: 50px;
+    
+}
+.skilvalues3{
+    animation: load3 3s normal forwards;
+    background-color: black;
+    height: 25px;
+    width: 0;
+    border-radius: 50px;
+}
+.skill p {
+    padding-left: 10px;
+    color: white;
+   
+}
+
+.project-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.project-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+.box{
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+}
+
+
+
+
+@keyframes load {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 98%;
+    }
+
+}
+@keyframes load1 {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 95%;
+    }
+
+}
+@keyframes load2 {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 70%;
+    }
+
+}
+@keyframes load3 {
+    0%{
+        width: 0;
+    }
+    100%{
+        width: 93%;
+    }
+
+}
+
+
+
+
